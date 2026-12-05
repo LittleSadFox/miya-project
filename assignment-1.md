@@ -9,4 +9,5 @@
 ## Learn to use git
 - Install git in your mac's terminal;
 - set up the git origin repo to point to this https://github.com/LittleSadFox/miya-project/;
+- Understand what is a git branch, clone the repo from git, git switch to your first branch "assignment-1";
 - Commit your work and push to this repo.
